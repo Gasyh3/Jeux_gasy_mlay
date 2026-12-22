@@ -1,0 +1,23 @@
+# Secrets : jamais dans le dépôt (seul le modèle .env.example est suivi)
+.env
+.env.*
+!.env.example
+
+# Dépendances installées
+node_modules/
+
+# Résultats de compilation
+dist/
+
+# Couverture de tests
+coverage/
+
+# Fichiers système macOS
+.DS_Store
+
+# Captures d'écran de contrôle
+docs/captures/
+
+# Sorties des tests de bout en bout
+test-results/
+playwright-report/
